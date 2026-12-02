@@ -1,7 +1,43 @@
 {
-  "periodStart": "2026-09-01",
-  "periodEnd": "2026-11-30",
+  "periodStart": "2026-09-03",
+  "periodEnd": "2026-12-02",
   "records": [
+    {
+      "id": "C-00488-26",
+      "parcel": "04020D03316",
+      "issued": "2026-12-01",
+      "address": "151 MAIN ST",
+      "type": "COMM-SUPPRESSION SYSTEM",
+      "discipline": "Building",
+      "value": 0,
+      "work": [
+        "Building"
+      ]
+    },
+    {
+      "id": "C-00489-26",
+      "parcel": "04020C09005",
+      "issued": "2026-12-01",
+      "address": "314 GRANDVIEW AVE",
+      "type": "COMMERCIAL-NEW CONSTRUCTN",
+      "discipline": "Building",
+      "value": 500000,
+      "work": [
+        "Building"
+      ]
+    },
+    {
+      "id": "C-00490-26",
+      "parcel": "04020C09005",
+      "issued": "2026-12-01",
+      "address": "314 GRANDVIEW AVE",
+      "type": "COMMERCIAL-NEW CONSTRUCTN",
+      "discipline": "Building",
+      "value": 500000,
+      "work": [
+        "Building"
+      ]
+    },
     {
       "id": "C-00481-26",
       "parcel": "04020B05049",
@@ -188,6 +224,18 @@
       ]
     },
     {
+      "id": "C-00333-26",
+      "parcel": "",
+      "issued": "2026-09-16",
+      "address": "826 HIGH ST",
+      "type": "ELECTRIC",
+      "discipline": "Electrical",
+      "value": 0,
+      "work": [
+        "Electrical"
+      ]
+    },
+    {
       "id": "C-00372-26",
       "parcel": "",
       "issued": "2026-09-16",
@@ -212,24 +260,10 @@
         "Electrical",
         "HVAC"
       ]
-    },
-    {
-      "id": "C-00333-26",
-      "parcel": "04020A06063",
-      "issued": "2026-09-02",
-      "address": "826 HIGH ST",
-      "type": "COMMERCIAL-NEW CONSTRUCTN",
-      "discipline": "Building",
-      "value": 1300000,
-      "work": [
-        "Building",
-        "Electrical",
-        "HVAC"
-      ]
     }
   ],
-  "sourceUrl": "https://building.medinaco.org/permits/permitList.php?code=C&sDate=09%2F01%2F26&eDate=11%2F30%2F26",
-  "collectedAt": "2026-11-30T23:27:49.202Z",
-  "lastAttempt": "2026-11-30T23:27:49.202Z",
+  "sourceUrl": "https://building.medinaco.org/permits/permitList.php?code=C&sDate=09%2F03%2F26&eDate=12%2F02%2F26",
+  "collectedAt": "2026-12-02T08:04:14.841Z",
+  "lastAttempt": "2026-12-02T08:04:14.841Z",
   "status": "ok"
 }

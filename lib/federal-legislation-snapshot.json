@@ -7,7 +7,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119-hr.zip",
-      "archiveHash": "4144325e442b25223fc0d07a5be510f44ba466974058adcf83842356fbd56dc8",
+      "archiveHash": "865a70bbfe60654144124430e954f250f268130df70ec5278c8c2d36f101041e",
       "records": [
         {
           "bill": "H.R. 10938",
@@ -2076,8 +2076,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-11-30T23:28:04.788147+00:00",
-      "lastAttempt": "2026-11-30T23:28:04.788147+00:00",
+      "collectedAt": "2026-12-02T08:04:30.046684+00:00",
+      "lastAttempt": "2026-12-02T08:04:30.046684+00:00",
       "status": "ok"
     },
     {
@@ -2086,7 +2086,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119-s.zip",
-      "archiveHash": "7c10e035f4b7de9949c9d80fd065580e5ae45ca65004d1452b19b4d40238ca9e",
+      "archiveHash": "99ef3cf106032a5bbab969e37334b3234138208fd517a5389143047a596d9640",
       "records": [
         {
           "bill": "S. 5689",
@@ -2286,7 +2286,7 @@
           "title": "Connected Vehicle Security Act of 2026",
           "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4429",
           "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4429.xml",
-          "sourceHash": "07f85e86776752a36c983d4c96d117187de89ff4352ee8e1ff9263456abb0e4c",
+          "sourceHash": "0370b77e81ef34a2bda0d8a26ca314edda5bd3a6ac7794e8a9a522176203e7a9",
           "representative": "Bernie Moreno",
           "role": "Sponsor",
           "bioguideId": "M001242",
@@ -2295,7 +2295,7 @@
           "session": "119th Congress",
           "origin": "Senate",
           "introduced": "2026-04-29",
-          "updated": "2026-11-21T03:06:34Z",
+          "updated": "2026-12-01T12:03:22Z",
           "latestAction": {
             "date": "2026-09-22",
             "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 671."
@@ -2438,7 +2438,7 @@
           "title": "American Glove Act of 2026",
           "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5239",
           "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5239.xml",
-          "sourceHash": "627d6dfeb534fd1bee25c8ea253b7162f2524ab42fdfaddb006ed09a787aa27c",
+          "sourceHash": "28ad39027fa2c8031b79088c1d4626c7f497d5d493b7febebb8965fcb38c4f5d",
           "representative": "Bernie Moreno",
           "role": "Sponsor",
           "bioguideId": "M001242",
@@ -2447,7 +2447,7 @@
           "session": "119th Congress",
           "origin": "Senate",
           "introduced": "2026-08-04",
-          "updated": "2026-10-14T18:30:09Z",
+          "updated": "2026-12-01T12:03:22Z",
           "latestAction": {
             "date": "2026-08-04",
             "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs."
@@ -3743,8 +3743,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-11-30T23:28:04.788147+00:00",
-      "lastAttempt": "2026-11-30T23:28:04.788147+00:00",
+      "collectedAt": "2026-12-02T08:04:30.046684+00:00",
+      "lastAttempt": "2026-12-02T08:04:30.046684+00:00",
       "status": "ok"
     },
     {
@@ -3753,7 +3753,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119-s.zip",
-      "archiveHash": "7c10e035f4b7de9949c9d80fd065580e5ae45ca65004d1452b19b4d40238ca9e",
+      "archiveHash": "99ef3cf106032a5bbab969e37334b3234138208fd517a5389143047a596d9640",
       "records": [
         {
           "bill": "S. 2434",
@@ -6908,8 +6908,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-11-30T23:28:04.788147+00:00",
-      "lastAttempt": "2026-11-30T23:28:04.788147+00:00",
+      "collectedAt": "2026-12-02T08:04:30.046684+00:00",
+      "lastAttempt": "2026-12-02T08:04:30.046684+00:00",
       "status": "ok"
     }
   ]
