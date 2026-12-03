@@ -7,7 +7,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119-hr.zip",
-      "archiveHash": "865a70bbfe60654144124430e954f250f268130df70ec5278c8c2d36f101041e",
+      "archiveHash": "37881a8616a6793f4f8b5288e764d0d299dc81bbf34c01019aa72ac889f3634e",
       "records": [
         {
           "bill": "H.R. 10938",
@@ -2076,8 +2076,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-02T08:04:30.046684+00:00",
-      "lastAttempt": "2026-12-02T08:04:30.046684+00:00",
+      "collectedAt": "2026-12-03T12:41:08.480482+00:00",
+      "lastAttempt": "2026-12-03T12:41:08.480482+00:00",
       "status": "ok"
     },
     {
@@ -2086,8 +2086,96 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119-s.zip",
-      "archiveHash": "99ef3cf106032a5bbab969e37334b3234138208fd517a5389143047a596d9640",
+      "archiveHash": "187012c9b7d12459612ddca8b5e37cafee4616009a6f30ac10abdd7906f030f9",
       "records": [
+        {
+          "bill": "S. 5239",
+          "number": 5239,
+          "title": "American Glove Act of 2026",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5239",
+          "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5239.xml",
+          "sourceHash": "3b2a6c831aa53d03fd970b084e89311d2fc5de4e809b2bbd2007bdc87c1e5a76",
+          "representative": "Bernie Moreno",
+          "role": "Sponsor",
+          "bioguideId": "M001242",
+          "level": "Federal",
+          "jurisdiction": "Federal",
+          "session": "119th Congress",
+          "origin": "Senate",
+          "introduced": "2026-08-04",
+          "updated": "2026-12-03T06:08:25Z",
+          "latestAction": {
+            "date": "2026-12-01",
+            "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 743."
+          },
+          "status": "On the Senate calendar",
+          "milestones": [
+            {
+              "label": "Introduced",
+              "done": true,
+              "date": "2026-08-04"
+            },
+            {
+              "label": "Senate passed",
+              "done": false,
+              "date": ""
+            },
+            {
+              "label": "House passed",
+              "done": false,
+              "date": ""
+            },
+            {
+              "label": "President",
+              "done": false,
+              "date": ""
+            },
+            {
+              "label": "Signed",
+              "done": false,
+              "date": ""
+            }
+          ],
+          "actions": [
+            {
+              "date": "2026-12-01",
+              "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 743.",
+              "code": "",
+              "type": "Calendars"
+            },
+            {
+              "date": "2026-12-01",
+              "text": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+              "code": "",
+              "type": "Committee"
+            },
+            {
+              "date": "2026-12-01",
+              "text": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+              "code": "14000",
+              "type": "Committee"
+            },
+            {
+              "date": "2026-12-01",
+              "text": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
+              "code": "",
+              "type": "Committee"
+            },
+            {
+              "date": "2026-08-04",
+              "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+              "code": "",
+              "type": "IntroReferral"
+            },
+            {
+              "date": "2026-08-04",
+              "text": "Introduced in Senate",
+              "code": "10000",
+              "type": "IntroReferral"
+            }
+          ],
+          "summary": ""
+        },
         {
           "bill": "S. 5689",
           "number": 5689,
@@ -2286,7 +2374,7 @@
           "title": "Connected Vehicle Security Act of 2026",
           "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4429",
           "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4429.xml",
-          "sourceHash": "0370b77e81ef34a2bda0d8a26ca314edda5bd3a6ac7794e8a9a522176203e7a9",
+          "sourceHash": "2c0fe6a70ffdea28b55475db47252df103562bbfc4c0e0803a8e9ddbcb7d5aa2",
           "representative": "Bernie Moreno",
           "role": "Sponsor",
           "bioguideId": "M001242",
@@ -2295,7 +2383,7 @@
           "session": "119th Congress",
           "origin": "Senate",
           "introduced": "2026-04-29",
-          "updated": "2026-12-01T12:03:22Z",
+          "updated": "2026-12-02T12:03:28Z",
           "latestAction": {
             "date": "2026-09-22",
             "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 671."
@@ -2425,70 +2513,6 @@
             },
             {
               "date": "2026-08-08",
-              "text": "Introduced in Senate",
-              "code": "10000",
-              "type": "IntroReferral"
-            }
-          ],
-          "summary": ""
-        },
-        {
-          "bill": "S. 5239",
-          "number": 5239,
-          "title": "American Glove Act of 2026",
-          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5239",
-          "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5239.xml",
-          "sourceHash": "28ad39027fa2c8031b79088c1d4626c7f497d5d493b7febebb8965fcb38c4f5d",
-          "representative": "Bernie Moreno",
-          "role": "Sponsor",
-          "bioguideId": "M001242",
-          "level": "Federal",
-          "jurisdiction": "Federal",
-          "session": "119th Congress",
-          "origin": "Senate",
-          "introduced": "2026-08-04",
-          "updated": "2026-12-01T12:03:22Z",
-          "latestAction": {
-            "date": "2026-08-04",
-            "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs."
-          },
-          "status": "In Senate committee",
-          "milestones": [
-            {
-              "label": "Introduced",
-              "done": true,
-              "date": "2026-08-04"
-            },
-            {
-              "label": "Senate passed",
-              "done": false,
-              "date": ""
-            },
-            {
-              "label": "House passed",
-              "done": false,
-              "date": ""
-            },
-            {
-              "label": "President",
-              "done": false,
-              "date": ""
-            },
-            {
-              "label": "Signed",
-              "done": false,
-              "date": ""
-            }
-          ],
-          "actions": [
-            {
-              "date": "2026-08-04",
-              "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-              "code": "",
-              "type": "IntroReferral"
-            },
-            {
-              "date": "2026-08-04",
               "text": "Introduced in Senate",
               "code": "10000",
               "type": "IntroReferral"
@@ -3743,8 +3767,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-02T08:04:30.046684+00:00",
-      "lastAttempt": "2026-12-02T08:04:30.046684+00:00",
+      "collectedAt": "2026-12-03T12:41:08.480482+00:00",
+      "lastAttempt": "2026-12-03T12:41:08.480482+00:00",
       "status": "ok"
     },
     {
@@ -3753,7 +3777,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119-s.zip",
-      "archiveHash": "99ef3cf106032a5bbab969e37334b3234138208fd517a5389143047a596d9640",
+      "archiveHash": "187012c9b7d12459612ddca8b5e37cafee4616009a6f30ac10abdd7906f030f9",
       "records": [
         {
           "bill": "S. 2434",
@@ -6908,8 +6932,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-02T08:04:30.046684+00:00",
-      "lastAttempt": "2026-12-02T08:04:30.046684+00:00",
+      "collectedAt": "2026-12-03T12:41:08.480482+00:00",
+      "lastAttempt": "2026-12-03T12:41:08.480482+00:00",
       "status": "ok"
     }
   ]
