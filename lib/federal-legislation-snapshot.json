@@ -7,7 +7,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119-hr.zip",
-      "archiveHash": "37881a8616a6793f4f8b5288e764d0d299dc81bbf34c01019aa72ac889f3634e",
+      "archiveHash": "8fc5a3703580f4d169997249dadfa5fd4a4b7b4cda35554e1e4ab1aa017371d9",
       "records": [
         {
           "bill": "H.R. 10938",
@@ -2076,8 +2076,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-03T12:41:08.480482+00:00",
-      "lastAttempt": "2026-12-03T12:41:08.480482+00:00",
+      "collectedAt": "2026-12-04T19:13:27.725666+00:00",
+      "lastAttempt": "2026-12-04T19:13:27.725666+00:00",
       "status": "ok"
     },
     {
@@ -2086,7 +2086,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119-s.zip",
-      "archiveHash": "187012c9b7d12459612ddca8b5e37cafee4616009a6f30ac10abdd7906f030f9",
+      "archiveHash": "7ae30f21076d89fd62e4f831e56b40655881392f515a261e19b7778560da110a",
       "records": [
         {
           "bill": "S. 5239",
@@ -2374,7 +2374,7 @@
           "title": "Connected Vehicle Security Act of 2026",
           "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4429",
           "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4429.xml",
-          "sourceHash": "2c0fe6a70ffdea28b55475db47252df103562bbfc4c0e0803a8e9ddbcb7d5aa2",
+          "sourceHash": "3057bbf599bf81a5319003c5b9c4d4079367730492c226470bb4676196586416",
           "representative": "Bernie Moreno",
           "role": "Sponsor",
           "bioguideId": "M001242",
@@ -2383,7 +2383,7 @@
           "session": "119th Congress",
           "origin": "Senate",
           "introduced": "2026-04-29",
-          "updated": "2026-12-02T12:03:28Z",
+          "updated": "2026-12-04T12:03:28Z",
           "latestAction": {
             "date": "2026-09-22",
             "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 671."
@@ -3767,8 +3767,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-03T12:41:08.480482+00:00",
-      "lastAttempt": "2026-12-03T12:41:08.480482+00:00",
+      "collectedAt": "2026-12-04T19:13:27.725666+00:00",
+      "lastAttempt": "2026-12-04T19:13:27.725666+00:00",
       "status": "ok"
     },
     {
@@ -3777,7 +3777,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119-s.zip",
-      "archiveHash": "187012c9b7d12459612ddca8b5e37cafee4616009a6f30ac10abdd7906f030f9",
+      "archiveHash": "7ae30f21076d89fd62e4f831e56b40655881392f515a261e19b7778560da110a",
       "records": [
         {
           "bill": "S. 2434",
@@ -6873,7 +6873,7 @@
           "title": "Leveraging Artificial Intelligence to Streamline the Code of Federal Regulations Act of 2025",
           "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1110",
           "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1110.xml",
-          "sourceHash": "591b7a9a9aeb4a3cd357100556a23690e469f01530fddcac302f1339c3601eb3",
+          "sourceHash": "79d5625700745613ad3617cb7f81e62609c7291b37169d8ec87a5fd875a5ab84",
           "representative": "Jon Husted",
           "role": "Sponsor",
           "bioguideId": "H001104",
@@ -6882,7 +6882,7 @@
           "session": "119th Congress",
           "origin": "Senate",
           "introduced": "2025-03-25",
-          "updated": "2026-02-10T00:09:28Z",
+          "updated": "2026-12-03T12:03:25Z",
           "latestAction": {
             "date": "2025-03-25",
             "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs."
@@ -6932,8 +6932,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-03T12:41:08.480482+00:00",
-      "lastAttempt": "2026-12-03T12:41:08.480482+00:00",
+      "collectedAt": "2026-12-04T19:13:27.725666+00:00",
+      "lastAttempt": "2026-12-04T19:13:27.725666+00:00",
       "status": "ok"
     }
   ]

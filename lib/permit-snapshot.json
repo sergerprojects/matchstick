@@ -1,7 +1,19 @@
 {
-  "periodStart": "2026-09-04",
-  "periodEnd": "2026-12-03",
+  "periodStart": "2026-09-05",
+  "periodEnd": "2026-12-04",
   "records": [
+    {
+      "id": "C-00492-26",
+      "parcel": "04020A04047",
+      "issued": "2026-12-04",
+      "address": "988 HIGH ST",
+      "type": "COMM-SUPPRESSION SYSTEM",
+      "discipline": "Building",
+      "value": 0,
+      "work": [
+        "Building"
+      ]
+    },
     {
       "id": "C-00488-26",
       "parcel": "04020D03316",
@@ -262,8 +274,8 @@
       ]
     }
   ],
-  "sourceUrl": "https://building.medinaco.org/permits/permitList.php?code=C&sDate=09%2F04%2F26&eDate=12%2F03%2F26",
-  "collectedAt": "2026-12-03T12:40:54.146Z",
-  "lastAttempt": "2026-12-03T12:40:54.146Z",
+  "sourceUrl": "https://building.medinaco.org/permits/permitList.php?code=C&sDate=09%2F05%2F26&eDate=12%2F04%2F26",
+  "collectedAt": "2026-12-04T19:13:03.695Z",
+  "lastAttempt": "2026-12-04T19:13:03.695Z",
   "status": "ok"
 }
