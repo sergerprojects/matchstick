@@ -7,7 +7,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119-hr.zip",
-      "archiveHash": "8fc5a3703580f4d169997249dadfa5fd4a4b7b4cda35554e1e4ab1aa017371d9",
+      "archiveHash": "0c5c96e4ad409a00234a415c580be17db266bbbcd649a709abc830ec9e9399af",
       "records": [
         {
           "bill": "H.R. 10938",
@@ -2076,8 +2076,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-04T19:13:27.725666+00:00",
-      "lastAttempt": "2026-12-04T19:13:27.725666+00:00",
+      "collectedAt": "2026-12-05T18:49:11.331000+00:00",
+      "lastAttempt": "2026-12-05T18:49:11.331000+00:00",
       "status": "ok"
     },
     {
@@ -2086,7 +2086,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119-s.zip",
-      "archiveHash": "7ae30f21076d89fd62e4f831e56b40655881392f515a261e19b7778560da110a",
+      "archiveHash": "73fcdea2377833784a072f620c5c5bfe9b797cc49b4ea718f7aa70f68a26c18b",
       "records": [
         {
           "bill": "S. 5239",
@@ -2094,7 +2094,7 @@
           "title": "American Glove Act of 2026",
           "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5239",
           "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5239.xml",
-          "sourceHash": "3b2a6c831aa53d03fd970b084e89311d2fc5de4e809b2bbd2007bdc87c1e5a76",
+          "sourceHash": "e9670f5dd24e1ef9f020bc0b96256daa1fe65efa4ccf814b3322f32b58f7a300",
           "representative": "Bernie Moreno",
           "role": "Sponsor",
           "bioguideId": "M001242",
@@ -2103,7 +2103,7 @@
           "session": "119th Congress",
           "origin": "Senate",
           "introduced": "2026-08-04",
-          "updated": "2026-12-03T06:08:25Z",
+          "updated": "2026-12-04T17:21:26Z",
           "latestAction": {
             "date": "2026-12-01",
             "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 743."
@@ -3767,8 +3767,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-04T19:13:27.725666+00:00",
-      "lastAttempt": "2026-12-04T19:13:27.725666+00:00",
+      "collectedAt": "2026-12-05T18:49:11.331000+00:00",
+      "lastAttempt": "2026-12-05T18:49:11.331000+00:00",
       "status": "ok"
     },
     {
@@ -3777,7 +3777,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119-s.zip",
-      "archiveHash": "7ae30f21076d89fd62e4f831e56b40655881392f515a261e19b7778560da110a",
+      "archiveHash": "73fcdea2377833784a072f620c5c5bfe9b797cc49b4ea718f7aa70f68a26c18b",
       "records": [
         {
           "bill": "S. 2434",
@@ -6932,8 +6932,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-04T19:13:27.725666+00:00",
-      "lastAttempt": "2026-12-04T19:13:27.725666+00:00",
+      "collectedAt": "2026-12-05T18:49:11.331000+00:00",
+      "lastAttempt": "2026-12-05T18:49:11.331000+00:00",
       "status": "ok"
     }
   ]
