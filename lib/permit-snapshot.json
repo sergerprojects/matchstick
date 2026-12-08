@@ -1,7 +1,19 @@
 {
-  "periodStart": "2026-09-08",
-  "periodEnd": "2026-12-07",
+  "periodStart": "2026-09-09",
+  "periodEnd": "2026-12-08",
   "records": [
+    {
+      "id": "C-00147-25",
+      "parcel": "",
+      "issued": "2026-12-08",
+      "address": "314 GRANDVIEW AVE",
+      "type": "ELECTRIC",
+      "discipline": "Electrical",
+      "value": 0,
+      "work": [
+        "Electrical"
+      ]
+    },
     {
       "id": "C-00492-26",
       "parcel": "04020A04047",
@@ -274,8 +286,8 @@
       ]
     }
   ],
-  "sourceUrl": "https://building.medinaco.org/permits/permitList.php?code=C&sDate=09%2F08%2F26&eDate=12%2F07%2F26",
-  "collectedAt": "2026-12-07T23:52:17.616Z",
-  "lastAttempt": "2026-12-07T23:52:17.616Z",
+  "sourceUrl": "https://building.medinaco.org/permits/permitList.php?code=C&sDate=09%2F09%2F26&eDate=12%2F08%2F26",
+  "collectedAt": "2026-12-08T21:58:06.121Z",
+  "lastAttempt": "2026-12-08T21:58:06.121Z",
   "status": "ok"
 }
