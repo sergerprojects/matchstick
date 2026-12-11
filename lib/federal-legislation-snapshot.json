@@ -7,7 +7,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119-hr.zip",
-      "archiveHash": "8b3f4ab7693dc7c8d6c777f41e03dacd747ca8e22b2a8eaf771b7be384c39362",
+      "archiveHash": "72ab062b05ffbfda5ef63974e1af0a2f714009c1225e504d8297d6e0ec357162",
       "records": [
         {
           "bill": "H.R. 10938",
@@ -2076,8 +2076,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-10T00:58:05.036215+00:00",
-      "lastAttempt": "2026-12-10T00:58:05.036215+00:00",
+      "collectedAt": "2026-12-11T03:36:47.071670+00:00",
+      "lastAttempt": "2026-12-11T03:36:47.071670+00:00",
       "status": "ok"
     },
     {
@@ -2086,15 +2086,85 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119-s.zip",
-      "archiveHash": "d63dbbb4d2b7988361c68a8f06205fae847f214fdd8ece57dfec79fd2bf40a8c",
+      "archiveHash": "68419f0c7bb4c62e8e6a89c3790c54f2580e8c2a5a3ea05d6fa343132ba94e27",
       "records": [
+        {
+          "bill": "S. 5688",
+          "number": 5688,
+          "title": "Acquired Lands Revenue Modernization Act",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5688",
+          "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5688.xml",
+          "sourceHash": "788040f6084d3e2ddf196488457fa65a9419c7cf7e472961111dbc193d702c8e",
+          "representative": "Bernie Moreno",
+          "role": "Sponsor",
+          "bioguideId": "M001242",
+          "level": "Federal",
+          "jurisdiction": "Federal",
+          "session": "119th Congress",
+          "origin": "Senate",
+          "introduced": "2026-10-15",
+          "updated": "2026-12-10T12:03:26Z",
+          "latestAction": {
+            "date": "2026-12-09",
+            "text": "Committee on Energy and Natural Resources. Hearings held."
+          },
+          "status": "In Senate committee",
+          "milestones": [
+            {
+              "label": "Introduced",
+              "done": true,
+              "date": "2026-10-15"
+            },
+            {
+              "label": "Senate passed",
+              "done": false,
+              "date": ""
+            },
+            {
+              "label": "House passed",
+              "done": false,
+              "date": ""
+            },
+            {
+              "label": "President",
+              "done": false,
+              "date": ""
+            },
+            {
+              "label": "Signed",
+              "done": false,
+              "date": ""
+            }
+          ],
+          "actions": [
+            {
+              "date": "2026-12-09",
+              "text": "Committee on Energy and Natural Resources. Hearings held.",
+              "code": "",
+              "type": "Committee"
+            },
+            {
+              "date": "2026-10-15",
+              "text": "Read twice and referred to the Committee on Energy and Natural Resources under authority of the order of the Senate of 09/30/2026.",
+              "code": "",
+              "type": "IntroReferral"
+            },
+            {
+              "date": "2026-10-15",
+              "text": "Introduced in Senate",
+              "code": "10000",
+              "type": "IntroReferral"
+            }
+          ],
+          "summary": ""
+        },
         {
           "bill": "S. 5239",
           "number": 5239,
           "title": "American Glove Act of 2026",
           "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5239",
           "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5239.xml",
-          "sourceHash": "e9670f5dd24e1ef9f020bc0b96256daa1fe65efa4ccf814b3322f32b58f7a300",
+          "sourceHash": "dd72fa8081f95b60005eedc87d97ad74d46733851d25085a752981583a6795fa",
           "representative": "Bernie Moreno",
           "role": "Sponsor",
           "bioguideId": "M001242",
@@ -2103,7 +2173,7 @@
           "session": "119th Congress",
           "origin": "Senate",
           "introduced": "2026-08-04",
-          "updated": "2026-12-04T17:21:26Z",
+          "updated": "2026-12-09T12:03:29Z",
           "latestAction": {
             "date": "2026-12-01",
             "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 743."
@@ -2241,70 +2311,6 @@
           "summary": ""
         },
         {
-          "bill": "S. 5688",
-          "number": 5688,
-          "title": "Acquired Lands Revenue Modernization Act",
-          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5688",
-          "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5688.xml",
-          "sourceHash": "7ca35058465861d0fb0a85fbf43f973734cfc7ea7b776b3b1e8dbd31ccda2043",
-          "representative": "Bernie Moreno",
-          "role": "Sponsor",
-          "bioguideId": "M001242",
-          "level": "Federal",
-          "jurisdiction": "Federal",
-          "session": "119th Congress",
-          "origin": "Senate",
-          "introduced": "2026-10-15",
-          "updated": "2026-10-30T11:04:10Z",
-          "latestAction": {
-            "date": "2026-10-15",
-            "text": "Read twice and referred to the Committee on Energy and Natural Resources under authority of the order of the Senate of 09/30/2026."
-          },
-          "status": "In Senate committee",
-          "milestones": [
-            {
-              "label": "Introduced",
-              "done": true,
-              "date": "2026-10-15"
-            },
-            {
-              "label": "Senate passed",
-              "done": false,
-              "date": ""
-            },
-            {
-              "label": "House passed",
-              "done": false,
-              "date": ""
-            },
-            {
-              "label": "President",
-              "done": false,
-              "date": ""
-            },
-            {
-              "label": "Signed",
-              "done": false,
-              "date": ""
-            }
-          ],
-          "actions": [
-            {
-              "date": "2026-10-15",
-              "text": "Read twice and referred to the Committee on Energy and Natural Resources under authority of the order of the Senate of 09/30/2026.",
-              "code": "",
-              "type": "IntroReferral"
-            },
-            {
-              "date": "2026-10-15",
-              "text": "Introduced in Senate",
-              "code": "10000",
-              "type": "IntroReferral"
-            }
-          ],
-          "summary": ""
-        },
-        {
           "bill": "S. 5666",
           "number": 5666,
           "title": "NO CHEATS Act",
@@ -2374,7 +2380,7 @@
           "title": "Connected Vehicle Security Act of 2026",
           "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4429",
           "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4429.xml",
-          "sourceHash": "3057bbf599bf81a5319003c5b9c4d4079367730492c226470bb4676196586416",
+          "sourceHash": "2500215f165a72688ee000ca70897ec7264969c37e211b39e04f7ce0b7fe6555",
           "representative": "Bernie Moreno",
           "role": "Sponsor",
           "bioguideId": "M001242",
@@ -2383,7 +2389,7 @@
           "session": "119th Congress",
           "origin": "Senate",
           "introduced": "2026-04-29",
-          "updated": "2026-12-04T12:03:28Z",
+          "updated": "2026-12-10T12:03:26Z",
           "latestAction": {
             "date": "2026-09-22",
             "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 671."
@@ -2654,7 +2660,7 @@
           "title": "Stopping Transfers of Public Funds Abroad Act",
           "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3746",
           "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3746.xml",
-          "sourceHash": "1004c1aa68ef2f11652891a58830b6a936b5cd2d551ca9e9b3d23b8c41e95eae",
+          "sourceHash": "7ec653e0910304bd2313cf27a49074d8d1856f5266ce6ca01f8a4d2e0323e0dd",
           "representative": "Bernie Moreno",
           "role": "Sponsor",
           "bioguideId": "M001242",
@@ -2663,7 +2669,7 @@
           "session": "119th Congress",
           "origin": "Senate",
           "introduced": "2026-01-29",
-          "updated": "2026-03-11T11:03:19Z",
+          "updated": "2026-12-08T21:54:52Z",
           "latestAction": {
             "date": "2026-01-29",
             "text": "Read twice and referred to the Committee on Finance."
@@ -3767,8 +3773,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-10T00:58:05.036215+00:00",
-      "lastAttempt": "2026-12-10T00:58:05.036215+00:00",
+      "collectedAt": "2026-12-11T03:36:47.071670+00:00",
+      "lastAttempt": "2026-12-11T03:36:47.071670+00:00",
       "status": "ok"
     },
     {
@@ -3777,8 +3783,126 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119-s.zip",
-      "archiveHash": "d63dbbb4d2b7988361c68a8f06205fae847f214fdd8ece57dfec79fd2bf40a8c",
+      "archiveHash": "68419f0c7bb4c62e8e6a89c3790c54f2580e8c2a5a3ea05d6fa343132ba94e27",
       "records": [
+        {
+          "bill": "S. 4745",
+          "number": 4745,
+          "title": "A bill to designate the facility of the United States Postal Service located at 201 East Grant Avenue in Georgetown, Ohio, as the \"Ulysses S. Grant Post Office Building\".",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4745",
+          "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4745.xml",
+          "sourceHash": "9a82449564a509e745939b1a95e3b81826b16937755752656f686f7874df9d25",
+          "representative": "Jon Husted",
+          "role": "Sponsor",
+          "bioguideId": "H001104",
+          "level": "Federal",
+          "jurisdiction": "Federal",
+          "session": "119th Congress",
+          "origin": "Senate",
+          "introduced": "2026-06-10",
+          "updated": "2026-12-10T13:51:48Z",
+          "latestAction": {
+            "date": "2026-12-09",
+            "text": "Held at the desk."
+          },
+          "status": "Passed Senate \u00b7 House consideration",
+          "milestones": [
+            {
+              "label": "Introduced",
+              "done": true,
+              "date": "2026-06-10"
+            },
+            {
+              "label": "Senate passed",
+              "done": true,
+              "date": "2026-12-08"
+            },
+            {
+              "label": "House passed",
+              "done": false,
+              "date": ""
+            },
+            {
+              "label": "President",
+              "done": false,
+              "date": ""
+            },
+            {
+              "label": "Signed",
+              "done": false,
+              "date": ""
+            }
+          ],
+          "actions": [
+            {
+              "date": "2026-12-09",
+              "text": "Held at the desk.",
+              "code": "H15000",
+              "type": "Floor"
+            },
+            {
+              "date": "2026-12-09",
+              "text": "Received in the House.",
+              "code": "H14000",
+              "type": "Floor"
+            },
+            {
+              "date": "2026-12-09",
+              "text": "Message on Senate action sent to the House.",
+              "code": "",
+              "type": "Floor"
+            },
+            {
+              "date": "2026-12-08",
+              "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6051; text: CR S6051)",
+              "code": "",
+              "type": "Floor"
+            },
+            {
+              "date": "2026-12-08",
+              "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+              "code": "17000",
+              "type": "Floor"
+            },
+            {
+              "date": "2026-09-14",
+              "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 589.",
+              "code": "",
+              "type": "Calendars"
+            },
+            {
+              "date": "2026-09-14",
+              "text": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+              "code": "",
+              "type": "Committee"
+            },
+            {
+              "date": "2026-09-14",
+              "text": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+              "code": "14000",
+              "type": "Committee"
+            },
+            {
+              "date": "2026-08-06",
+              "text": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
+              "code": "",
+              "type": "Committee"
+            },
+            {
+              "date": "2026-06-10",
+              "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+              "code": "",
+              "type": "IntroReferral"
+            },
+            {
+              "date": "2026-06-10",
+              "text": "Introduced in Senate",
+              "code": "10000",
+              "type": "IntroReferral"
+            }
+          ],
+          "summary": "This bill designates the facility of the United States Postal Service located at 201 East Grant Avenue in Georgetown, Ohio, as the \"Ulysses S. Grant Post Office Building\"."
+        },
         {
           "bill": "S. 2434",
           "number": 2434,
@@ -4140,94 +4264,6 @@
             }
           ],
           "summary": ""
-        },
-        {
-          "bill": "S. 4745",
-          "number": 4745,
-          "title": "A bill to designate the facility of the United States Postal Service located at 201 East Grant Avenue in Georgetown, Ohio, as the \"Ulysses S. Grant Post Office Building\".",
-          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4745",
-          "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4745.xml",
-          "sourceHash": "bcfabef2268fbc1d8e6ced7d50289c9a20051ecc9dff6beb4a4e10d0bfa29d14",
-          "representative": "Jon Husted",
-          "role": "Sponsor",
-          "bioguideId": "H001104",
-          "level": "Federal",
-          "jurisdiction": "Federal",
-          "session": "119th Congress",
-          "origin": "Senate",
-          "introduced": "2026-06-10",
-          "updated": "2026-09-24T21:37:05Z",
-          "latestAction": {
-            "date": "2026-09-14",
-            "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 589."
-          },
-          "status": "On the Senate calendar",
-          "milestones": [
-            {
-              "label": "Introduced",
-              "done": true,
-              "date": "2026-06-10"
-            },
-            {
-              "label": "Senate passed",
-              "done": false,
-              "date": ""
-            },
-            {
-              "label": "House passed",
-              "done": false,
-              "date": ""
-            },
-            {
-              "label": "President",
-              "done": false,
-              "date": ""
-            },
-            {
-              "label": "Signed",
-              "done": false,
-              "date": ""
-            }
-          ],
-          "actions": [
-            {
-              "date": "2026-09-14",
-              "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 589.",
-              "code": "",
-              "type": "Calendars"
-            },
-            {
-              "date": "2026-09-14",
-              "text": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
-              "code": "",
-              "type": "Committee"
-            },
-            {
-              "date": "2026-09-14",
-              "text": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
-              "code": "14000",
-              "type": "Committee"
-            },
-            {
-              "date": "2026-08-06",
-              "text": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
-              "code": "",
-              "type": "Committee"
-            },
-            {
-              "date": "2026-06-10",
-              "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-              "code": "",
-              "type": "IntroReferral"
-            },
-            {
-              "date": "2026-06-10",
-              "text": "Introduced in Senate",
-              "code": "10000",
-              "type": "IntroReferral"
-            }
-          ],
-          "summary": "This bill designates the facility of the United States Postal Service located at 201 East Grant Avenue in Georgetown, Ohio, as the \"Ulysses S. Grant Post Office Building\"."
         },
         {
           "bill": "S. 3618",
@@ -6932,8 +6968,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-10T00:58:05.036215+00:00",
-      "lastAttempt": "2026-12-10T00:58:05.036215+00:00",
+      "collectedAt": "2026-12-11T03:36:47.071670+00:00",
+      "lastAttempt": "2026-12-11T03:36:47.071670+00:00",
       "status": "ok"
     }
   ]
