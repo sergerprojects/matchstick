@@ -7,7 +7,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119-hr.zip",
-      "archiveHash": "72ab062b05ffbfda5ef63974e1af0a2f714009c1225e504d8297d6e0ec357162",
+      "archiveHash": "67929c47f8851bd7a7a2fc977d9e23c5fbc1def7037fb32decf7c151fdf57bca",
       "records": [
         {
           "bill": "H.R. 10938",
@@ -2076,8 +2076,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-11T03:36:47.071670+00:00",
-      "lastAttempt": "2026-12-11T03:36:47.071670+00:00",
+      "collectedAt": "2026-12-12T03:27:54.982848+00:00",
+      "lastAttempt": "2026-12-12T03:27:54.982848+00:00",
       "status": "ok"
     },
     {
@@ -2086,8 +2086,132 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119-s.zip",
-      "archiveHash": "68419f0c7bb4c62e8e6a89c3790c54f2580e8c2a5a3ea05d6fa343132ba94e27",
+      "archiveHash": "f4a61ba59f29f4516e4d4d786000acee56198971811824b3c3e5317af14687d8",
       "records": [
+        {
+          "bill": "S. 5239",
+          "number": 5239,
+          "title": "American Glove Act of 2026",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5239",
+          "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5239.xml",
+          "sourceHash": "4fe364f1ea5cb4a13bf33c86d71c5f284612a6a2773ef728fe8eaa83e5cba657",
+          "representative": "Bernie Moreno",
+          "role": "Sponsor",
+          "bioguideId": "M001242",
+          "level": "Federal",
+          "jurisdiction": "Federal",
+          "session": "119th Congress",
+          "origin": "Senate",
+          "introduced": "2026-08-04",
+          "updated": "2026-12-11T19:47:29Z",
+          "latestAction": {
+            "date": "2026-12-10",
+            "text": "Held at the desk."
+          },
+          "status": "Passed Senate \u00b7 House consideration",
+          "milestones": [
+            {
+              "label": "Introduced",
+              "done": true,
+              "date": "2026-08-04"
+            },
+            {
+              "label": "Senate passed",
+              "done": true,
+              "date": "2026-12-10"
+            },
+            {
+              "label": "House passed",
+              "done": false,
+              "date": ""
+            },
+            {
+              "label": "President",
+              "done": false,
+              "date": ""
+            },
+            {
+              "label": "Signed",
+              "done": false,
+              "date": ""
+            }
+          ],
+          "actions": [
+            {
+              "date": "2026-12-10",
+              "text": "Held at the desk.",
+              "code": "H15000",
+              "type": "Floor"
+            },
+            {
+              "date": "2026-12-10",
+              "text": "Received in the House.",
+              "code": "H14000",
+              "type": "Floor"
+            },
+            {
+              "date": "2026-12-10",
+              "text": "Message on Senate action sent to the House.",
+              "code": "",
+              "type": "Floor"
+            },
+            {
+              "date": "2026-12-10",
+              "text": "Passed Senate with an amendment by Unanimous Consent. (text of amendment in the nature of a substitute: CR S6327-6328)",
+              "code": "",
+              "type": "Floor"
+            },
+            {
+              "date": "2026-12-10",
+              "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
+              "code": "17000",
+              "type": "Floor"
+            },
+            {
+              "date": "2026-12-10",
+              "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6140)",
+              "code": "",
+              "type": "Floor"
+            },
+            {
+              "date": "2026-12-01",
+              "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 743.",
+              "code": "",
+              "type": "Calendars"
+            },
+            {
+              "date": "2026-12-01",
+              "text": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+              "code": "",
+              "type": "Committee"
+            },
+            {
+              "date": "2026-12-01",
+              "text": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+              "code": "14000",
+              "type": "Committee"
+            },
+            {
+              "date": "2026-12-01",
+              "text": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
+              "code": "",
+              "type": "Committee"
+            },
+            {
+              "date": "2026-08-04",
+              "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+              "code": "",
+              "type": "IntroReferral"
+            },
+            {
+              "date": "2026-08-04",
+              "text": "Introduced in Senate",
+              "code": "10000",
+              "type": "IntroReferral"
+            }
+          ],
+          "summary": ""
+        },
         {
           "bill": "S. 5688",
           "number": 5688,
@@ -2151,94 +2275,6 @@
             },
             {
               "date": "2026-10-15",
-              "text": "Introduced in Senate",
-              "code": "10000",
-              "type": "IntroReferral"
-            }
-          ],
-          "summary": ""
-        },
-        {
-          "bill": "S. 5239",
-          "number": 5239,
-          "title": "American Glove Act of 2026",
-          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5239",
-          "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5239.xml",
-          "sourceHash": "dd72fa8081f95b60005eedc87d97ad74d46733851d25085a752981583a6795fa",
-          "representative": "Bernie Moreno",
-          "role": "Sponsor",
-          "bioguideId": "M001242",
-          "level": "Federal",
-          "jurisdiction": "Federal",
-          "session": "119th Congress",
-          "origin": "Senate",
-          "introduced": "2026-08-04",
-          "updated": "2026-12-09T12:03:29Z",
-          "latestAction": {
-            "date": "2026-12-01",
-            "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 743."
-          },
-          "status": "On the Senate calendar",
-          "milestones": [
-            {
-              "label": "Introduced",
-              "done": true,
-              "date": "2026-08-04"
-            },
-            {
-              "label": "Senate passed",
-              "done": false,
-              "date": ""
-            },
-            {
-              "label": "House passed",
-              "done": false,
-              "date": ""
-            },
-            {
-              "label": "President",
-              "done": false,
-              "date": ""
-            },
-            {
-              "label": "Signed",
-              "done": false,
-              "date": ""
-            }
-          ],
-          "actions": [
-            {
-              "date": "2026-12-01",
-              "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 743.",
-              "code": "",
-              "type": "Calendars"
-            },
-            {
-              "date": "2026-12-01",
-              "text": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
-              "code": "",
-              "type": "Committee"
-            },
-            {
-              "date": "2026-12-01",
-              "text": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
-              "code": "14000",
-              "type": "Committee"
-            },
-            {
-              "date": "2026-12-01",
-              "text": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
-              "code": "",
-              "type": "Committee"
-            },
-            {
-              "date": "2026-08-04",
-              "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-              "code": "",
-              "type": "IntroReferral"
-            },
-            {
-              "date": "2026-08-04",
               "text": "Introduced in Senate",
               "code": "10000",
               "type": "IntroReferral"
@@ -2380,7 +2416,7 @@
           "title": "Connected Vehicle Security Act of 2026",
           "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4429",
           "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4429.xml",
-          "sourceHash": "2500215f165a72688ee000ca70897ec7264969c37e211b39e04f7ce0b7fe6555",
+          "sourceHash": "ba37d1f791978caf3a7a89cb5d9e9bf31587fd95142fff034e3b24e5428e761e",
           "representative": "Bernie Moreno",
           "role": "Sponsor",
           "bioguideId": "M001242",
@@ -2389,7 +2425,7 @@
           "session": "119th Congress",
           "origin": "Senate",
           "introduced": "2026-04-29",
-          "updated": "2026-12-10T12:03:26Z",
+          "updated": "2026-12-11T12:03:34Z",
           "latestAction": {
             "date": "2026-09-22",
             "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 671."
@@ -3773,8 +3809,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-11T03:36:47.071670+00:00",
-      "lastAttempt": "2026-12-11T03:36:47.071670+00:00",
+      "collectedAt": "2026-12-12T03:27:54.982848+00:00",
+      "lastAttempt": "2026-12-12T03:27:54.982848+00:00",
       "status": "ok"
     },
     {
@@ -3783,8 +3819,72 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119-s.zip",
-      "archiveHash": "68419f0c7bb4c62e8e6a89c3790c54f2580e8c2a5a3ea05d6fa343132ba94e27",
+      "archiveHash": "f4a61ba59f29f4516e4d4d786000acee56198971811824b3c3e5317af14687d8",
       "records": [
+        {
+          "bill": "S. 5919",
+          "number": 5919,
+          "title": "A bill to amend title 18, United States Code, to improve the reporting requirements of electronic communication service providers and remote computing services with respect to the prevention of sexual victimization of children, and for other purposes.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5919",
+          "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5919.xml",
+          "sourceHash": "62d12161b2805218e9028a4651119307db4f0a4a3b6108f2ac316fb53aaa7f6c",
+          "representative": "Jon Husted",
+          "role": "Sponsor",
+          "bioguideId": "H001104",
+          "level": "Federal",
+          "jurisdiction": "Federal",
+          "session": "119th Congress",
+          "origin": "Senate",
+          "introduced": "2026-12-10",
+          "updated": "2026-12-11T11:56:28Z",
+          "latestAction": {
+            "date": "2026-12-10",
+            "text": "Read twice and referred to the Committee on the Judiciary."
+          },
+          "status": "In Senate committee",
+          "milestones": [
+            {
+              "label": "Introduced",
+              "done": true,
+              "date": "2026-12-10"
+            },
+            {
+              "label": "Senate passed",
+              "done": false,
+              "date": ""
+            },
+            {
+              "label": "House passed",
+              "done": false,
+              "date": ""
+            },
+            {
+              "label": "President",
+              "done": false,
+              "date": ""
+            },
+            {
+              "label": "Signed",
+              "done": false,
+              "date": ""
+            }
+          ],
+          "actions": [
+            {
+              "date": "2026-12-10",
+              "text": "Read twice and referred to the Committee on the Judiciary.",
+              "code": "",
+              "type": "IntroReferral"
+            },
+            {
+              "date": "2026-12-10",
+              "text": "Introduced in Senate",
+              "code": "10000",
+              "type": "IntroReferral"
+            }
+          ],
+          "summary": ""
+        },
         {
           "bill": "S. 4745",
           "number": 4745,
@@ -6968,8 +7068,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-11T03:36:47.071670+00:00",
-      "lastAttempt": "2026-12-11T03:36:47.071670+00:00",
+      "collectedAt": "2026-12-12T03:27:54.982848+00:00",
+      "lastAttempt": "2026-12-12T03:27:54.982848+00:00",
       "status": "ok"
     }
   ]

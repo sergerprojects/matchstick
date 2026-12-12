@@ -1,6 +1,6 @@
 {
-  "periodStart": "2026-09-11",
-  "periodEnd": "2026-12-10",
+  "periodStart": "2026-09-12",
+  "periodEnd": "2026-12-11",
   "records": [
     {
       "id": "C-00147-25",
@@ -260,6 +260,19 @@
       ]
     },
     {
+      "id": "C-00367-26",
+      "parcel": "",
+      "issued": "2026-09-16",
+      "address": "1255 HIGH ST",
+      "type": "ELECTRIC",
+      "discipline": "Electrical",
+      "value": 0,
+      "work": [
+        "Electrical",
+        "HVAC"
+      ]
+    },
+    {
       "id": "C-00372-26",
       "parcel": "",
       "issued": "2026-09-16",
@@ -270,24 +283,10 @@
       "work": [
         "HVAC"
       ]
-    },
-    {
-      "id": "C-00367-26",
-      "parcel": "04020B03048",
-      "issued": "2026-09-11",
-      "address": "1255 HIGH ST",
-      "type": "COMMERCIAL-REMODEL",
-      "discipline": "Building",
-      "value": 500000,
-      "work": [
-        "Building",
-        "Electrical",
-        "HVAC"
-      ]
     }
   ],
-  "sourceUrl": "https://building.medinaco.org/permits/permitList.php?code=C&sDate=09%2F11%2F26&eDate=12%2F10%2F26",
-  "collectedAt": "2026-12-11T03:36:28.318Z",
-  "lastAttempt": "2026-12-11T03:36:28.318Z",
+  "sourceUrl": "https://building.medinaco.org/permits/permitList.php?code=C&sDate=09%2F12%2F26&eDate=12%2F11%2F26",
+  "collectedAt": "2026-12-12T03:27:38.798Z",
+  "lastAttempt": "2026-12-12T03:27:38.798Z",
   "status": "ok"
 }
