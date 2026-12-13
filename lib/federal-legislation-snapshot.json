@@ -7,7 +7,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119-hr.zip",
-      "archiveHash": "67929c47f8851bd7a7a2fc977d9e23c5fbc1def7037fb32decf7c151fdf57bca",
+      "archiveHash": "41f6cc26d71ce96b956a5e3952f2cef961464bb574c557408b0a91af94dc8060",
       "records": [
         {
           "bill": "H.R. 10938",
@@ -2076,8 +2076,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-12T03:27:54.982848+00:00",
-      "lastAttempt": "2026-12-12T03:27:54.982848+00:00",
+      "collectedAt": "2026-12-13T02:04:48.424128+00:00",
+      "lastAttempt": "2026-12-13T02:04:48.424128+00:00",
       "status": "ok"
     },
     {
@@ -2086,7 +2086,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119-s.zip",
-      "archiveHash": "f4a61ba59f29f4516e4d4d786000acee56198971811824b3c3e5317af14687d8",
+      "archiveHash": "ed5dc50528ba3f5e3a03ce3f35278d1581c7e994dffd5d535546648087e91e7a",
       "records": [
         {
           "bill": "S. 5239",
@@ -2094,7 +2094,7 @@
           "title": "American Glove Act of 2026",
           "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5239",
           "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5239.xml",
-          "sourceHash": "4fe364f1ea5cb4a13bf33c86d71c5f284612a6a2773ef728fe8eaa83e5cba657",
+          "sourceHash": "02089a85e519e1ee871a8d39efcf6b507af788d040947b6484a5017e2ce2a06a",
           "representative": "Bernie Moreno",
           "role": "Sponsor",
           "bioguideId": "M001242",
@@ -2103,7 +2103,7 @@
           "session": "119th Congress",
           "origin": "Senate",
           "introduced": "2026-08-04",
-          "updated": "2026-12-11T19:47:29Z",
+          "updated": "2026-12-12T12:08:35Z",
           "latestAction": {
             "date": "2026-12-10",
             "text": "Held at the desk."
@@ -2696,7 +2696,7 @@
           "title": "Stopping Transfers of Public Funds Abroad Act",
           "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3746",
           "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3746.xml",
-          "sourceHash": "7ec653e0910304bd2313cf27a49074d8d1856f5266ce6ca01f8a4d2e0323e0dd",
+          "sourceHash": "835069ce933862a62e57cd0105b991114e805132217425e63eea5d7de07cc9fc",
           "representative": "Bernie Moreno",
           "role": "Sponsor",
           "bioguideId": "M001242",
@@ -2705,7 +2705,7 @@
           "session": "119th Congress",
           "origin": "Senate",
           "introduced": "2026-01-29",
-          "updated": "2026-12-08T21:54:52Z",
+          "updated": "2026-12-12T00:25:22Z",
           "latestAction": {
             "date": "2026-01-29",
             "text": "Read twice and referred to the Committee on Finance."
@@ -3809,8 +3809,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-12T03:27:54.982848+00:00",
-      "lastAttempt": "2026-12-12T03:27:54.982848+00:00",
+      "collectedAt": "2026-12-13T02:04:48.424128+00:00",
+      "lastAttempt": "2026-12-13T02:04:48.424128+00:00",
       "status": "ok"
     },
     {
@@ -3819,7 +3819,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119-s.zip",
-      "archiveHash": "f4a61ba59f29f4516e4d4d786000acee56198971811824b3c3e5317af14687d8",
+      "archiveHash": "ed5dc50528ba3f5e3a03ce3f35278d1581c7e994dffd5d535546648087e91e7a",
       "records": [
         {
           "bill": "S. 5919",
@@ -7068,8 +7068,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-12T03:27:54.982848+00:00",
-      "lastAttempt": "2026-12-12T03:27:54.982848+00:00",
+      "collectedAt": "2026-12-13T02:04:48.424128+00:00",
+      "lastAttempt": "2026-12-13T02:04:48.424128+00:00",
       "status": "ok"
     }
   ]
