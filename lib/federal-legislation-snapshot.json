@@ -2076,8 +2076,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-16T04:46:53.714019+00:00",
-      "lastAttempt": "2026-12-16T04:46:53.714019+00:00",
+      "collectedAt": "2026-12-16T19:57:49.231553+00:00",
+      "lastAttempt": "2026-12-16T19:57:49.231553+00:00",
       "status": "ok"
     },
     {
@@ -2086,7 +2086,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119-s.zip",
-      "archiveHash": "458567d3bb31a967946f9325071aaba688712a4e77e481ffb27213915b2a33c8",
+      "archiveHash": "1bd319ed334c817752cb9552e8504b253678455876cf4285863b53f30d646163",
       "records": [
         {
           "bill": "S. 5239",
@@ -3809,8 +3809,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-16T04:46:53.714019+00:00",
-      "lastAttempt": "2026-12-16T04:46:53.714019+00:00",
+      "collectedAt": "2026-12-16T19:57:49.231553+00:00",
+      "lastAttempt": "2026-12-16T19:57:49.231553+00:00",
       "status": "ok"
     },
     {
@@ -3819,7 +3819,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119-s.zip",
-      "archiveHash": "458567d3bb31a967946f9325071aaba688712a4e77e481ffb27213915b2a33c8",
+      "archiveHash": "1bd319ed334c817752cb9552e8504b253678455876cf4285863b53f30d646163",
       "records": [
         {
           "bill": "S. 5919",
@@ -7068,8 +7068,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-16T04:46:53.714019+00:00",
-      "lastAttempt": "2026-12-16T04:46:53.714019+00:00",
+      "collectedAt": "2026-12-16T19:57:49.231553+00:00",
+      "lastAttempt": "2026-12-16T19:57:49.231553+00:00",
       "status": "ok"
     }
   ]

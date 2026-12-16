@@ -1,6 +1,6 @@
 {
-  "periodStart": "2026-09-16",
-  "periodEnd": "2026-12-15",
+  "periodStart": "2026-09-17",
+  "periodEnd": "2026-12-16",
   "records": [
     {
       "id": "C-00147-25",
@@ -248,36 +248,11 @@
       ]
     },
     {
-      "id": "C-00333-26",
-      "parcel": "",
-      "issued": "2026-09-16",
-      "address": "826 HIGH ST",
-      "type": "ELECTRIC",
-      "discipline": "Electrical",
-      "value": 0,
-      "work": [
-        "Electrical"
-      ]
-    },
-    {
       "id": "C-00367-26",
       "parcel": "",
-      "issued": "2026-09-16",
+      "issued": "2026-09-18",
       "address": "1255 HIGH ST",
-      "type": "ELECTRIC",
-      "discipline": "Electrical",
-      "value": 0,
-      "work": [
-        "Electrical",
-        "HVAC"
-      ]
-    },
-    {
-      "id": "C-00372-26",
-      "parcel": "",
-      "issued": "2026-09-16",
-      "address": "174 N LYMAN STREET",
-      "type": "COMMERCIAL HVAC",
+      "type": "HVAC",
       "discipline": "HVAC",
       "value": 0,
       "work": [
@@ -285,8 +260,8 @@
       ]
     }
   ],
-  "sourceUrl": "https://building.medinaco.org/permits/permitList.php?code=C&sDate=09%2F16%2F26&eDate=12%2F15%2F26",
-  "collectedAt": "2026-12-16T04:46:37.444Z",
-  "lastAttempt": "2026-12-16T04:46:37.444Z",
+  "sourceUrl": "https://building.medinaco.org/permits/permitList.php?code=C&sDate=09%2F17%2F26&eDate=12%2F16%2F26",
+  "collectedAt": "2026-12-16T19:57:19.296Z",
+  "lastAttempt": "2026-12-16T19:57:19.296Z",
   "status": "ok"
 }
