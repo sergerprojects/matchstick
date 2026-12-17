@@ -2077,8 +2077,9 @@
         }
       ],
       "collectedAt": "2026-12-16T19:57:49.231553+00:00",
-      "lastAttempt": "2026-12-16T19:57:49.231553+00:00",
-      "status": "ok"
+      "lastAttempt": "2026-12-17T16:41:09.095059+00:00",
+      "status": "stale",
+      "error": "File is not a zip file"
     },
     {
       "representative": "Bernie Moreno",
@@ -2086,7 +2087,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119-s.zip",
-      "archiveHash": "1bd319ed334c817752cb9552e8504b253678455876cf4285863b53f30d646163",
+      "archiveHash": "7a8d5835a91a7c0a4947fc5cb006fa929bcf7db47d15e23fd8dc281411cb0b6c",
       "records": [
         {
           "bill": "S. 5239",
@@ -3809,8 +3810,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-16T19:57:49.231553+00:00",
-      "lastAttempt": "2026-12-16T19:57:49.231553+00:00",
+      "collectedAt": "2026-12-17T16:41:09.095059+00:00",
+      "lastAttempt": "2026-12-17T16:41:09.095059+00:00",
       "status": "ok"
     },
     {
@@ -3819,8 +3820,114 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119-s.zip",
-      "archiveHash": "1bd319ed334c817752cb9552e8504b253678455876cf4285863b53f30d646163",
+      "archiveHash": "7a8d5835a91a7c0a4947fc5cb006fa929bcf7db47d15e23fd8dc281411cb0b6c",
       "records": [
+        {
+          "bill": "S. 3618",
+          "number": 3618,
+          "title": "No Fentanyl on Social Media Act of 2026",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3618",
+          "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3618.xml",
+          "sourceHash": "a15ee014b543daff107082db2ad07f2f03cd5e1a8c12b9d759b97fe35cab65e2",
+          "representative": "Jon Husted",
+          "role": "Sponsor",
+          "bioguideId": "H001104",
+          "level": "Federal",
+          "jurisdiction": "Federal",
+          "session": "119th Congress",
+          "origin": "Senate",
+          "introduced": "2026-01-13",
+          "updated": "2026-12-17T12:03:24Z",
+          "latestAction": {
+            "date": "2026-12-16",
+            "text": "Message on Senate action sent to the House."
+          },
+          "status": "Passed Senate \u00b7 House consideration",
+          "milestones": [
+            {
+              "label": "Introduced",
+              "done": true,
+              "date": "2026-01-13"
+            },
+            {
+              "label": "Senate passed",
+              "done": true,
+              "date": "2026-12-15"
+            },
+            {
+              "label": "House passed",
+              "done": false,
+              "date": ""
+            },
+            {
+              "label": "President",
+              "done": false,
+              "date": ""
+            },
+            {
+              "label": "Signed",
+              "done": false,
+              "date": ""
+            }
+          ],
+          "actions": [
+            {
+              "date": "2026-12-16",
+              "text": "Message on Senate action sent to the House.",
+              "code": "",
+              "type": "Floor"
+            },
+            {
+              "date": "2026-12-15",
+              "text": "Passed Senate with amendments by Unanimous Consent.",
+              "code": "",
+              "type": "Floor"
+            },
+            {
+              "date": "2026-12-15",
+              "text": "Passed/agreed to in Senate: Passed Senate with amendments by Unanimous Consent.",
+              "code": "17000",
+              "type": "Floor"
+            },
+            {
+              "date": "2026-09-14",
+              "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 561.",
+              "code": "",
+              "type": "Calendars"
+            },
+            {
+              "date": "2026-09-14",
+              "text": "Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with amendments. With written report No. 119-142.",
+              "code": "",
+              "type": "Committee"
+            },
+            {
+              "date": "2026-09-14",
+              "text": "Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with amendments. With written report No. 119-142.",
+              "code": "14000",
+              "type": "Committee"
+            },
+            {
+              "date": "2026-04-14",
+              "text": "Committee on Commerce, Science, and Transportation. Ordered to be reported with amendments favorably.",
+              "code": "",
+              "type": "Committee"
+            },
+            {
+              "date": "2026-01-13",
+              "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+              "code": "",
+              "type": "IntroReferral"
+            },
+            {
+              "date": "2026-01-13",
+              "text": "Introduced in Senate",
+              "code": "10000",
+              "type": "IntroReferral"
+            }
+          ],
+          "summary": ""
+        },
         {
           "bill": "S. 5919",
           "number": 5919,
@@ -4358,94 +4465,6 @@
             },
             {
               "date": "2026-09-14",
-              "text": "Introduced in Senate",
-              "code": "10000",
-              "type": "IntroReferral"
-            }
-          ],
-          "summary": ""
-        },
-        {
-          "bill": "S. 3618",
-          "number": 3618,
-          "title": "No Fentanyl on Social Media Act of 2026",
-          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3618",
-          "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3618.xml",
-          "sourceHash": "d9d91ab4dfe8cb9888a20f46151a359470c952463b57d9fb8c5e6a54dfd88db9",
-          "representative": "Jon Husted",
-          "role": "Sponsor",
-          "bioguideId": "H001104",
-          "level": "Federal",
-          "jurisdiction": "Federal",
-          "session": "119th Congress",
-          "origin": "Senate",
-          "introduced": "2026-01-13",
-          "updated": "2026-10-31T02:42:10Z",
-          "latestAction": {
-            "date": "2026-09-14",
-            "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 561."
-          },
-          "status": "On the Senate calendar",
-          "milestones": [
-            {
-              "label": "Introduced",
-              "done": true,
-              "date": "2026-01-13"
-            },
-            {
-              "label": "Senate passed",
-              "done": false,
-              "date": ""
-            },
-            {
-              "label": "House passed",
-              "done": false,
-              "date": ""
-            },
-            {
-              "label": "President",
-              "done": false,
-              "date": ""
-            },
-            {
-              "label": "Signed",
-              "done": false,
-              "date": ""
-            }
-          ],
-          "actions": [
-            {
-              "date": "2026-09-14",
-              "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 561.",
-              "code": "",
-              "type": "Calendars"
-            },
-            {
-              "date": "2026-09-14",
-              "text": "Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with amendments. With written report No. 119-142.",
-              "code": "",
-              "type": "Committee"
-            },
-            {
-              "date": "2026-09-14",
-              "text": "Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with amendments. With written report No. 119-142.",
-              "code": "14000",
-              "type": "Committee"
-            },
-            {
-              "date": "2026-04-14",
-              "text": "Committee on Commerce, Science, and Transportation. Ordered to be reported with amendments favorably.",
-              "code": "",
-              "type": "Committee"
-            },
-            {
-              "date": "2026-01-13",
-              "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-              "code": "",
-              "type": "IntroReferral"
-            },
-            {
-              "date": "2026-01-13",
               "text": "Introduced in Senate",
               "code": "10000",
               "type": "IntroReferral"
@@ -5059,7 +5078,7 @@
           "title": "U.S. Swine Health Improvement Plan Act of 2026",
           "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4893",
           "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4893.xml",
-          "sourceHash": "f1b9110d032940e49d27773c498831e034d2588725bd1a23408599f83f1aefe2",
+          "sourceHash": "4ab0f4e929700290b3983a99f629f7e50f1b400673c237fc1303bbfc7f86ffb3",
           "representative": "Jon Husted",
           "role": "Sponsor",
           "bioguideId": "H001104",
@@ -5068,7 +5087,7 @@
           "session": "119th Congress",
           "origin": "Senate",
           "introduced": "2026-06-24",
-          "updated": "2026-11-17T21:56:24Z",
+          "updated": "2026-12-16T13:45:42Z",
           "latestAction": {
             "date": "2026-06-24",
             "text": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry."
@@ -7068,8 +7087,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-16T19:57:49.231553+00:00",
-      "lastAttempt": "2026-12-16T19:57:49.231553+00:00",
+      "collectedAt": "2026-12-17T16:41:09.095059+00:00",
+      "lastAttempt": "2026-12-17T16:41:09.095059+00:00",
       "status": "ok"
     }
   ]
