@@ -7,7 +7,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119-hr.zip",
-      "archiveHash": "a9d5260ee995c7c298c797801d64f19699a9f8cb7616e2a69952ad43b8a1ee4c",
+      "archiveHash": "7a71a13644aef2b793abe9e48c862fd95abc016ba2343c7b686939f7eeb92a9e",
       "records": [
         {
           "bill": "H.R. 10938",
@@ -2076,10 +2076,9 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-16T19:57:49.231553+00:00",
-      "lastAttempt": "2026-12-17T16:41:09.095059+00:00",
-      "status": "stale",
-      "error": "File is not a zip file"
+      "collectedAt": "2026-12-18T16:21:45.051293+00:00",
+      "lastAttempt": "2026-12-18T16:21:45.051293+00:00",
+      "status": "ok"
     },
     {
       "representative": "Bernie Moreno",
@@ -2087,7 +2086,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119-s.zip",
-      "archiveHash": "7a8d5835a91a7c0a4947fc5cb006fa929bcf7db47d15e23fd8dc281411cb0b6c",
+      "archiveHash": "4f1a8303435c20f1f6f0cf42b1c207b09f10dcdaa3e4de2553394121e20070e2",
       "records": [
         {
           "bill": "S. 5239",
@@ -3810,8 +3809,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-17T16:41:09.095059+00:00",
-      "lastAttempt": "2026-12-17T16:41:09.095059+00:00",
+      "collectedAt": "2026-12-18T16:21:45.051293+00:00",
+      "lastAttempt": "2026-12-18T16:21:45.051293+00:00",
       "status": "ok"
     },
     {
@@ -3820,7 +3819,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119-s.zip",
-      "archiveHash": "7a8d5835a91a7c0a4947fc5cb006fa929bcf7db47d15e23fd8dc281411cb0b6c",
+      "archiveHash": "4f1a8303435c20f1f6f0cf42b1c207b09f10dcdaa3e4de2553394121e20070e2",
       "records": [
         {
           "bill": "S. 3618",
@@ -3828,7 +3827,7 @@
           "title": "No Fentanyl on Social Media Act of 2026",
           "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3618",
           "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3618.xml",
-          "sourceHash": "a15ee014b543daff107082db2ad07f2f03cd5e1a8c12b9d759b97fe35cab65e2",
+          "sourceHash": "3e121c9a67a530f3741fb1569bc93965c3b9c189f90eb427a9102be0c2a49122",
           "representative": "Jon Husted",
           "role": "Sponsor",
           "bioguideId": "H001104",
@@ -3837,10 +3836,10 @@
           "session": "119th Congress",
           "origin": "Senate",
           "introduced": "2026-01-13",
-          "updated": "2026-12-17T12:03:24Z",
+          "updated": "2026-12-17T16:43:51Z",
           "latestAction": {
             "date": "2026-12-16",
-            "text": "Message on Senate action sent to the House."
+            "text": "Held at the desk."
           },
           "status": "Passed Senate \u00b7 House consideration",
           "milestones": [
@@ -3873,13 +3872,25 @@
           "actions": [
             {
               "date": "2026-12-16",
+              "text": "Held at the desk.",
+              "code": "H15000",
+              "type": "Floor"
+            },
+            {
+              "date": "2026-12-16",
+              "text": "Received in the House.",
+              "code": "H14000",
+              "type": "Floor"
+            },
+            {
+              "date": "2026-12-16",
               "text": "Message on Senate action sent to the House.",
               "code": "",
               "type": "Floor"
             },
             {
               "date": "2026-12-15",
-              "text": "Passed Senate with amendments by Unanimous Consent.",
+              "text": "Passed Senate with amendments by Unanimous Consent. (consideration: CR S6564-6565; text of amendment in the nature of a substitute: CR S6565)",
               "code": "",
               "type": "Floor"
             },
@@ -3931,10 +3942,10 @@
         {
           "bill": "S. 5919",
           "number": 5919,
-          "title": "A bill to amend title 18, United States Code, to improve the reporting requirements of electronic communication service providers and remote computing services with respect to the prevention of sexual victimization of children, and for other purposes.",
+          "title": "SAFE Children Act",
           "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5919",
           "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5919.xml",
-          "sourceHash": "62d12161b2805218e9028a4651119307db4f0a4a3b6108f2ac316fb53aaa7f6c",
+          "sourceHash": "ba1591b7c48ae781b973845ff8bde64ae250144490a5e7128f6d50133a11bf70",
           "representative": "Jon Husted",
           "role": "Sponsor",
           "bioguideId": "H001104",
@@ -3943,7 +3954,7 @@
           "session": "119th Congress",
           "origin": "Senate",
           "introduced": "2026-12-10",
-          "updated": "2026-12-11T11:56:28Z",
+          "updated": "2026-12-18T06:53:18Z",
           "latestAction": {
             "date": "2026-12-10",
             "text": "Read twice and referred to the Committee on the Judiciary."
@@ -7087,8 +7098,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-17T16:41:09.095059+00:00",
-      "lastAttempt": "2026-12-17T16:41:09.095059+00:00",
+      "collectedAt": "2026-12-18T16:21:45.051293+00:00",
+      "lastAttempt": "2026-12-18T16:21:45.051293+00:00",
       "status": "ok"
     }
   ]

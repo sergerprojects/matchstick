@@ -1,6 +1,6 @@
 {
-  "periodStart": "2026-09-18",
-  "periodEnd": "2026-12-17",
+  "periodStart": "2026-09-19",
+  "periodEnd": "2026-12-18",
   "records": [
     {
       "id": "C-00147-25",
@@ -246,22 +246,10 @@
         "Building",
         "Electrical"
       ]
-    },
-    {
-      "id": "C-00367-26",
-      "parcel": "",
-      "issued": "2026-09-18",
-      "address": "1255 HIGH ST",
-      "type": "HVAC",
-      "discipline": "HVAC",
-      "value": 0,
-      "work": [
-        "HVAC"
-      ]
     }
   ],
-  "sourceUrl": "https://building.medinaco.org/permits/permitList.php?code=C&sDate=09%2F18%2F26&eDate=12%2F17%2F26",
-  "collectedAt": "2026-12-17T16:40:50.396Z",
-  "lastAttempt": "2026-12-17T16:40:50.396Z",
+  "sourceUrl": "https://building.medinaco.org/permits/permitList.php?code=C&sDate=09%2F19%2F26&eDate=12%2F18%2F26",
+  "collectedAt": "2026-12-18T16:21:26.108Z",
+  "lastAttempt": "2026-12-18T16:21:26.108Z",
   "status": "ok"
 }
