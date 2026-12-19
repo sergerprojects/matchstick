@@ -99,7 +99,9 @@
         "Senate committee reported the bill",
         "Passed By Senate",
         "Introduced In House",
-        "In House Committee"
+        "In House Committee",
+        "House committee reported the bill",
+        "Passed By House"
       ],
       "finalStage": {
         "label": "Sent To The Governor",
@@ -224,7 +226,7 @@
     }
   ],
   "sourceUrl": "https://www.ohiosenate.gov/members/mark-romanchuk/legislation",
-  "collectedAt": "2026-12-18T16:21:26.108Z",
-  "lastAttempt": "2026-12-18T16:21:26.108Z",
+  "collectedAt": "2026-12-19T15:29:59.658Z",
+  "lastAttempt": "2026-12-19T15:29:59.658Z",
   "status": "ok"
 }
