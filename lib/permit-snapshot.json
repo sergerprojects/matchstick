@@ -1,7 +1,19 @@
 {
-  "periodStart": "2026-09-21",
-  "periodEnd": "2026-12-20",
+  "periodStart": "2026-09-22",
+  "periodEnd": "2026-12-21",
   "records": [
+    {
+      "id": "C-00511-26",
+      "parcel": "",
+      "issued": "2026-12-21",
+      "address": "1021 HIGH ST",
+      "type": "COMMERCIAL SIGN",
+      "discipline": "Electrical",
+      "value": 0,
+      "work": [
+        "Electrical"
+      ]
+    },
     {
       "id": "C-00147-25",
       "parcel": "",
@@ -248,8 +260,8 @@
       ]
     }
   ],
-  "sourceUrl": "https://building.medinaco.org/permits/permitList.php?code=C&sDate=09%2F21%2F26&eDate=12%2F20%2F26",
-  "collectedAt": "2026-12-20T15:42:56.462Z",
-  "lastAttempt": "2026-12-20T15:42:56.462Z",
+  "sourceUrl": "https://building.medinaco.org/permits/permitList.php?code=C&sDate=09%2F22%2F26&eDate=12%2F21%2F26",
+  "collectedAt": "2026-12-21T19:51:10.539Z",
+  "lastAttempt": "2026-12-21T19:51:10.539Z",
   "status": "ok"
 }
