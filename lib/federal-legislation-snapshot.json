@@ -7,7 +7,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119-hr.zip",
-      "archiveHash": "b404d93679dd284f48154f027d8357e414e0799dcd79cd708da02d80be7881c0",
+      "archiveHash": "716553ffc475bd62de20600e8c9e0069babd38fab2dc9a48581468625593ac70",
       "records": [
         {
           "bill": "H.R. 10938",
@@ -2076,8 +2076,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-21T19:51:31.558083+00:00",
-      "lastAttempt": "2026-12-21T19:51:31.558083+00:00",
+      "collectedAt": "2026-12-22T17:36:17.837649+00:00",
+      "lastAttempt": "2026-12-22T17:36:17.837649+00:00",
       "status": "ok"
     },
     {
@@ -2086,7 +2086,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119-s.zip",
-      "archiveHash": "731ba8d42ae3d2ccbd57bbaf9abeacd0b346529386886e3e1876bdccc5a196bd",
+      "archiveHash": "9e0ef288b158930b348cef5fbc3722d083cb457e3204490726748db39007dfea",
       "records": [
         {
           "bill": "S. 8",
@@ -2164,7 +2164,7 @@
           "title": "American Glove Act of 2026",
           "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5239",
           "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5239.xml",
-          "sourceHash": "02089a85e519e1ee871a8d39efcf6b507af788d040947b6484a5017e2ce2a06a",
+          "sourceHash": "c36d56df95dad15340765e1050c0b048954ead606d9b3cf912a7fa146accb4a6",
           "representative": "Bernie Moreno",
           "role": "Sponsor",
           "bioguideId": "M001242",
@@ -2173,7 +2173,7 @@
           "session": "119th Congress",
           "origin": "Senate",
           "introduced": "2026-08-04",
-          "updated": "2026-12-12T12:08:35Z",
+          "updated": "2026-12-21T23:41:09Z",
           "latestAction": {
             "date": "2026-12-10",
             "text": "Held at the desk."
@@ -3879,8 +3879,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-21T19:51:31.558083+00:00",
-      "lastAttempt": "2026-12-21T19:51:31.558083+00:00",
+      "collectedAt": "2026-12-22T17:36:17.837649+00:00",
+      "lastAttempt": "2026-12-22T17:36:17.837649+00:00",
       "status": "ok"
     },
     {
@@ -3889,7 +3889,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119-s.zip",
-      "archiveHash": "731ba8d42ae3d2ccbd57bbaf9abeacd0b346529386886e3e1876bdccc5a196bd",
+      "archiveHash": "9e0ef288b158930b348cef5fbc3722d083cb457e3204490726748db39007dfea",
       "records": [
         {
           "bill": "S. 3618",
@@ -7168,8 +7168,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-21T19:51:31.558083+00:00",
-      "lastAttempt": "2026-12-21T19:51:31.558083+00:00",
+      "collectedAt": "2026-12-22T17:36:17.837649+00:00",
+      "lastAttempt": "2026-12-22T17:36:17.837649+00:00",
       "status": "ok"
     }
   ]
