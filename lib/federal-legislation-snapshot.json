@@ -7,7 +7,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119-hr.zip",
-      "archiveHash": "4ddc3c8f7dc227f87019ea93139f9489699696d3dfffafcc3fedcd89de3c12d8",
+      "archiveHash": "9f72dddec4202c50570468115e6f70bad9c61357c1f7d483ee1f4baf22de8f81",
       "records": [
         {
           "bill": "H.R. 10938",
@@ -2076,8 +2076,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-23T17:26:08.468376+00:00",
-      "lastAttempt": "2026-12-23T17:26:08.468376+00:00",
+      "collectedAt": "2026-12-24T17:20:00.448796+00:00",
+      "lastAttempt": "2026-12-24T17:20:00.448796+00:00",
       "status": "ok"
     },
     {
@@ -2086,7 +2086,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119-s.zip",
-      "archiveHash": "9cc817da76985f0f6e0a764f56bdef95de5a4cf619bfc29ffb6462855ebc8e52",
+      "archiveHash": "2d7c42c7c3cdb546b4df1dfba3f03271ed86c3bae9ff4b516cf3608a8b228c35",
       "records": [
         {
           "bill": "S. 8",
@@ -2094,7 +2094,7 @@
           "title": "American Glove Act of 2026",
           "url": "https://www.congress.gov/bill/119th-congress/senate-bill/8",
           "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s8.xml",
-          "sourceHash": "19ba0aea6bc23a7cec026e5d732c382d292e255e534f9dd06a25b6c490ea84ec",
+          "sourceHash": "d2a56ef9c781175bfb740a17c4d9c789574e4f5a2f208b45d568840b83b552c3",
           "representative": "Bernie Moreno",
           "role": "Sponsor",
           "bioguideId": "M001242",
@@ -3897,8 +3897,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-23T17:26:08.468376+00:00",
-      "lastAttempt": "2026-12-23T17:26:08.468376+00:00",
+      "collectedAt": "2026-12-24T17:20:00.448796+00:00",
+      "lastAttempt": "2026-12-24T17:20:00.448796+00:00",
       "status": "ok"
     },
     {
@@ -3907,7 +3907,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119-s.zip",
-      "archiveHash": "9cc817da76985f0f6e0a764f56bdef95de5a4cf619bfc29ffb6462855ebc8e52",
+      "archiveHash": "2d7c42c7c3cdb546b4df1dfba3f03271ed86c3bae9ff4b516cf3608a8b228c35",
       "records": [
         {
           "bill": "S. 3618",
@@ -4577,7 +4577,7 @@
           "title": "A bill to amend the Help America Vote Act of 2002 to require voters to provide photo identification.",
           "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5271",
           "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5271.xml",
-          "sourceHash": "6cf2e39f0d7265962da01379839d4844f7d663b4cd59208d579e8105c3902ecc",
+          "sourceHash": "f21c9fb7bc35ce53d5954a5a515c84ba2ade8e50910e58962f2f1621938234f1",
           "representative": "Jon Husted",
           "role": "Sponsor",
           "bioguideId": "H001104",
@@ -4586,7 +4586,7 @@
           "session": "119th Congress",
           "origin": "Senate",
           "introduced": "2026-08-05",
-          "updated": "2026-10-14T18:56:16Z",
+          "updated": "2026-12-23T02:52:52Z",
           "latestAction": {
             "date": "2026-08-08",
             "text": "Cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 52 - 46. Record Vote Number: 231."
@@ -5631,7 +5631,7 @@
           "title": "A bill to require voters to provide photo identification as a condition of casting a ballot, and for other purposes.",
           "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4155",
           "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4155.xml",
-          "sourceHash": "3c748d0c5fa3f1810b596688984d8a7980aa67e5a3f8c44bb075f1ec751e5630",
+          "sourceHash": "4fa294b72ce33929bcf5af129dd09a9a54f6ac62dfe1f04d01286541570f02f9",
           "representative": "Jon Husted",
           "role": "Sponsor",
           "bioguideId": "H001104",
@@ -5640,7 +5640,7 @@
           "session": "119th Congress",
           "origin": "Senate",
           "introduced": "2026-03-19",
-          "updated": "2026-10-14T18:56:15Z",
+          "updated": "2026-12-23T02:52:41Z",
           "latestAction": {
             "date": "2026-03-19",
             "text": "Read twice and referred to the Committee on Rules and Administration."
@@ -6143,7 +6143,7 @@
           "title": "Water Resources Technical Assistance Review Act of 2025",
           "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3317",
           "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3317.xml",
-          "sourceHash": "c5e841e19c8ec86f802120f0dabb3ea989c26ce427a5a15eb3b60aa9d583fa76",
+          "sourceHash": "b557965b8ededb60f66e9d02c391720b50d9b0302d98f7cd7a5ecd5b2dfdc08b",
           "representative": "Jon Husted",
           "role": "Sponsor",
           "bioguideId": "H001104",
@@ -6152,7 +6152,7 @@
           "session": "119th Congress",
           "origin": "Senate",
           "introduced": "2025-12-03",
-          "updated": "2026-09-08T18:12:22Z",
+          "updated": "2026-12-22T22:35:28Z",
           "latestAction": {
             "date": "2025-12-03",
             "text": "Read twice and referred to the Committee on Environment and Public Works."
@@ -7186,8 +7186,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-23T17:26:08.468376+00:00",
-      "lastAttempt": "2026-12-23T17:26:08.468376+00:00",
+      "collectedAt": "2026-12-24T17:20:00.448796+00:00",
+      "lastAttempt": "2026-12-24T17:20:00.448796+00:00",
       "status": "ok"
     }
   ]

@@ -1,6 +1,6 @@
 {
-  "periodStart": "2026-09-24",
-  "periodEnd": "2026-12-23",
+  "periodStart": "2026-09-25",
+  "periodEnd": "2026-12-24",
   "records": [
     {
       "id": "C-00511-26",
@@ -247,8 +247,8 @@
       ]
     }
   ],
-  "sourceUrl": "https://building.medinaco.org/permits/permitList.php?code=C&sDate=09%2F24%2F26&eDate=12%2F23%2F26",
-  "collectedAt": "2026-12-23T17:25:46.897Z",
-  "lastAttempt": "2026-12-23T17:25:46.897Z",
+  "sourceUrl": "https://building.medinaco.org/permits/permitList.php?code=C&sDate=09%2F25%2F26&eDate=12%2F24%2F26",
+  "collectedAt": "2026-12-24T17:19:42.707Z",
+  "lastAttempt": "2026-12-24T17:19:42.707Z",
   "status": "ok"
 }
