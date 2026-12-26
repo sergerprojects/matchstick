@@ -7,7 +7,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119-hr.zip",
-      "archiveHash": "195d779649c06bbbc274302ae4df2790d89a56a99c5b7917665809021aa7b80f",
+      "archiveHash": "227dccec20a9c57704e9cd99428c5ccbc00d06f6056c9e77bf35978f5167efd6",
       "records": [
         {
           "bill": "H.R. 10938",
@@ -2076,8 +2076,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-25T17:16:09.893549+00:00",
-      "lastAttempt": "2026-12-25T17:16:09.893549+00:00",
+      "collectedAt": "2026-12-26T16:28:57.537537+00:00",
+      "lastAttempt": "2026-12-26T16:28:57.537537+00:00",
       "status": "ok"
     },
     {
@@ -2086,7 +2086,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119-s.zip",
-      "archiveHash": "e6e23251e4ab4c3b240a75451717393fdc783b6019d9443700e596d8002dd106",
+      "archiveHash": "f83d7912fef3c583096ca14f541435d52bdc8f3b743cd341fc8d855a14f46a65",
       "records": [
         {
           "bill": "S. 8",
@@ -3897,8 +3897,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-25T17:16:09.893549+00:00",
-      "lastAttempt": "2026-12-25T17:16:09.893549+00:00",
+      "collectedAt": "2026-12-26T16:28:57.537537+00:00",
+      "lastAttempt": "2026-12-26T16:28:57.537537+00:00",
       "status": "ok"
     },
     {
@@ -3907,7 +3907,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119-s.zip",
-      "archiveHash": "e6e23251e4ab4c3b240a75451717393fdc783b6019d9443700e596d8002dd106",
+      "archiveHash": "f83d7912fef3c583096ca14f541435d52bdc8f3b743cd341fc8d855a14f46a65",
       "records": [
         {
           "bill": "S. 3618",
@@ -7186,8 +7186,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-25T17:16:09.893549+00:00",
-      "lastAttempt": "2026-12-25T17:16:09.893549+00:00",
+      "collectedAt": "2026-12-26T16:28:57.537537+00:00",
+      "lastAttempt": "2026-12-26T16:28:57.537537+00:00",
       "status": "ok"
     }
   ]
