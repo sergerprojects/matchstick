@@ -1,7 +1,19 @@
 {
-  "periodStart": "2026-09-28",
-  "periodEnd": "2026-12-27",
+  "periodStart": "2026-09-29",
+  "periodEnd": "2026-12-28",
   "records": [
+    {
+      "id": "C-00515-26",
+      "parcel": "",
+      "issued": "2026-12-28",
+      "address": "193 SMOKERISE DR",
+      "type": "COMMERCIAL ELECTRIC",
+      "discipline": "Electrical",
+      "value": 0,
+      "work": [
+        "Electrical"
+      ]
+    },
     {
       "id": "C-00511-26",
       "parcel": "",
@@ -247,8 +259,8 @@
       ]
     }
   ],
-  "sourceUrl": "https://building.medinaco.org/permits/permitList.php?code=C&sDate=09%2F28%2F26&eDate=12%2F27%2F26",
-  "collectedAt": "2026-12-27T16:59:38.534Z",
-  "lastAttempt": "2026-12-27T16:59:38.534Z",
+  "sourceUrl": "https://building.medinaco.org/permits/permitList.php?code=C&sDate=09%2F29%2F26&eDate=12%2F28%2F26",
+  "collectedAt": "2026-12-28T20:53:31.641Z",
+  "lastAttempt": "2026-12-28T20:53:31.641Z",
   "status": "ok"
 }
