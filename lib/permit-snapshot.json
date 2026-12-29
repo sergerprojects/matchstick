@@ -1,6 +1,6 @@
 {
-  "periodStart": "2026-09-29",
-  "periodEnd": "2026-12-28",
+  "periodStart": "2026-09-30",
+  "periodEnd": "2026-12-29",
   "records": [
     {
       "id": "C-00515-26",
@@ -233,34 +233,10 @@
       "work": [
         "Building"
       ]
-    },
-    {
-      "id": "C-00401-26",
-      "parcel": "04020C04100",
-      "issued": "2026-09-29",
-      "address": "280 GRANDVIEW AVE",
-      "type": "ALARM SYSTEM",
-      "discipline": "Building",
-      "value": 0,
-      "work": [
-        "Building"
-      ]
-    },
-    {
-      "id": "C-00402-26",
-      "parcel": "",
-      "issued": "2026-09-29",
-      "address": "165 SECOND ST",
-      "type": "COMM-GENERATOR",
-      "discipline": "Electrical",
-      "value": 0,
-      "work": [
-        "Electrical"
-      ]
     }
   ],
-  "sourceUrl": "https://building.medinaco.org/permits/permitList.php?code=C&sDate=09%2F29%2F26&eDate=12%2F28%2F26",
-  "collectedAt": "2026-12-28T20:53:31.641Z",
-  "lastAttempt": "2026-12-28T20:53:31.641Z",
+  "sourceUrl": "https://building.medinaco.org/permits/permitList.php?code=C&sDate=09%2F30%2F26&eDate=12%2F29%2F26",
+  "collectedAt": "2026-12-29T18:08:24.869Z",
+  "lastAttempt": "2026-12-29T18:08:24.869Z",
   "status": "ok"
 }

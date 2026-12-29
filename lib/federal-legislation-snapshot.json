@@ -7,7 +7,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119-hr.zip",
-      "archiveHash": "a3fa121468830cfb140a5b01fd996316ddb2cd5a1efef4c4692bd0e8afc0eb4a",
+      "archiveHash": "1084441a99185c5f57f4f689e245b696df9b6763ee6302c89c380dfd98cb344e",
       "records": [
         {
           "bill": "H.R. 10938",
@@ -2076,8 +2076,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-28T20:53:50.207933+00:00",
-      "lastAttempt": "2026-12-28T20:53:50.207933+00:00",
+      "collectedAt": "2026-12-29T18:08:44.768052+00:00",
+      "lastAttempt": "2026-12-29T18:08:44.768052+00:00",
       "status": "ok"
     },
     {
@@ -2086,7 +2086,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119-s.zip",
-      "archiveHash": "b03622484c0981032b750377e5b3a23afb6dff40fa27d3d68b9f2fa95b9ccd36",
+      "archiveHash": "ccb4ce7bb3c2817f809cff9a498692dc31745164979a55ae5f3aa74f2dcc2398",
       "records": [
         {
           "bill": "S. 8",
@@ -2094,7 +2094,7 @@
           "title": "American Glove Act of 2026",
           "url": "https://www.congress.gov/bill/119th-congress/senate-bill/8",
           "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s8.xml",
-          "sourceHash": "d2a56ef9c781175bfb740a17c4d9c789574e4f5a2f208b45d568840b83b552c3",
+          "sourceHash": "b11dea6d190428f2a295aa17385ebb620e496db8d0d7fc194295819bc2cb5db2",
           "representative": "Bernie Moreno",
           "role": "Sponsor",
           "bioguideId": "M001242",
@@ -2103,7 +2103,7 @@
           "session": "119th Congress",
           "origin": "Senate",
           "introduced": "2026-12-20",
-          "updated": "2026-12-22T12:55:14Z",
+          "updated": "2026-12-28T17:10:46Z",
           "latestAction": {
             "date": "2026-12-21",
             "text": "Held at the desk."
@@ -2157,7 +2157,7 @@
             },
             {
               "date": "2026-12-20",
-              "text": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
+              "text": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent. (consideration: CR S6839-6840; text: CR S6839-6840)",
               "code": "",
               "type": "Floor"
             },
@@ -3897,8 +3897,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-28T20:53:50.207933+00:00",
-      "lastAttempt": "2026-12-28T20:53:50.207933+00:00",
+      "collectedAt": "2026-12-29T18:08:44.768052+00:00",
+      "lastAttempt": "2026-12-29T18:08:44.768052+00:00",
       "status": "ok"
     },
     {
@@ -3907,7 +3907,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119-s.zip",
-      "archiveHash": "b03622484c0981032b750377e5b3a23afb6dff40fa27d3d68b9f2fa95b9ccd36",
+      "archiveHash": "ccb4ce7bb3c2817f809cff9a498692dc31745164979a55ae5f3aa74f2dcc2398",
       "records": [
         {
           "bill": "S. 3618",
@@ -7186,8 +7186,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-28T20:53:50.207933+00:00",
-      "lastAttempt": "2026-12-28T20:53:50.207933+00:00",
+      "collectedAt": "2026-12-29T18:08:44.768052+00:00",
+      "lastAttempt": "2026-12-29T18:08:44.768052+00:00",
       "status": "ok"
     }
   ]
