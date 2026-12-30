@@ -7,7 +7,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119-hr.zip",
-      "archiveHash": "1084441a99185c5f57f4f689e245b696df9b6763ee6302c89c380dfd98cb344e",
+      "archiveHash": "efdc06ff8e406a15467213d9c6dea3dd674c7b9f72b32ad64572bd6bdfcffb4d",
       "records": [
         {
           "bill": "H.R. 10938",
@@ -2076,8 +2076,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-29T18:08:44.768052+00:00",
-      "lastAttempt": "2026-12-29T18:08:44.768052+00:00",
+      "collectedAt": "2026-12-30T22:24:24.409760+00:00",
+      "lastAttempt": "2026-12-30T22:24:24.409760+00:00",
       "status": "ok"
     },
     {
@@ -2086,7 +2086,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119-s.zip",
-      "archiveHash": "ccb4ce7bb3c2817f809cff9a498692dc31745164979a55ae5f3aa74f2dcc2398",
+      "archiveHash": "3c6cd096b55958859fd9ed28f5e73810003724a67454fcb3dfcb27e747ae5c01",
       "records": [
         {
           "bill": "S. 8",
@@ -2094,7 +2094,7 @@
           "title": "American Glove Act of 2026",
           "url": "https://www.congress.gov/bill/119th-congress/senate-bill/8",
           "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s8.xml",
-          "sourceHash": "b11dea6d190428f2a295aa17385ebb620e496db8d0d7fc194295819bc2cb5db2",
+          "sourceHash": "ee7066822be009ade46ed579778e6ca21bc91b6b3cf0949795e0c995c3a8866b",
           "representative": "Bernie Moreno",
           "role": "Sponsor",
           "bioguideId": "M001242",
@@ -2103,7 +2103,7 @@
           "session": "119th Congress",
           "origin": "Senate",
           "introduced": "2026-12-20",
-          "updated": "2026-12-28T17:10:46Z",
+          "updated": "2026-12-30T16:33:21Z",
           "latestAction": {
             "date": "2026-12-21",
             "text": "Held at the desk."
@@ -2157,7 +2157,7 @@
             },
             {
               "date": "2026-12-20",
-              "text": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent. (consideration: CR S6839-6840; text: CR S6839-6840)",
+              "text": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
               "code": "",
               "type": "Floor"
             },
@@ -3897,8 +3897,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-29T18:08:44.768052+00:00",
-      "lastAttempt": "2026-12-29T18:08:44.768052+00:00",
+      "collectedAt": "2026-12-30T22:24:24.409760+00:00",
+      "lastAttempt": "2026-12-30T22:24:24.409760+00:00",
       "status": "ok"
     },
     {
@@ -3907,7 +3907,7 @@
       "level": "Federal",
       "session": "119th Congress",
       "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119-s.zip",
-      "archiveHash": "ccb4ce7bb3c2817f809cff9a498692dc31745164979a55ae5f3aa74f2dcc2398",
+      "archiveHash": "3c6cd096b55958859fd9ed28f5e73810003724a67454fcb3dfcb27e747ae5c01",
       "records": [
         {
           "bill": "S. 3618",
@@ -5177,7 +5177,7 @@
           "title": "U.S. Swine Health Improvement Plan Act of 2026",
           "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4893",
           "evidenceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4893.xml",
-          "sourceHash": "4ab0f4e929700290b3983a99f629f7e50f1b400673c237fc1303bbfc7f86ffb3",
+          "sourceHash": "aff6ca7258643c2848b9f79533caaf586e2f29f30efb83802e98b1d00ec0ac60",
           "representative": "Jon Husted",
           "role": "Sponsor",
           "bioguideId": "H001104",
@@ -5186,7 +5186,7 @@
           "session": "119th Congress",
           "origin": "Senate",
           "introduced": "2026-06-24",
-          "updated": "2026-12-16T13:45:42Z",
+          "updated": "2026-12-30T17:13:02Z",
           "latestAction": {
             "date": "2026-06-24",
             "text": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry."
@@ -7186,8 +7186,8 @@
           "summary": ""
         }
       ],
-      "collectedAt": "2026-12-29T18:08:44.768052+00:00",
-      "lastAttempt": "2026-12-29T18:08:44.768052+00:00",
+      "collectedAt": "2026-12-30T22:24:24.409760+00:00",
+      "lastAttempt": "2026-12-30T22:24:24.409760+00:00",
       "status": "ok"
     }
   ]
